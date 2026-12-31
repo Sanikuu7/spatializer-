@@ -1,6 +1,6 @@
 /* Service worker de Space Sounds: guarda la app para abrirla sin conexión.
    Sube VERSION cuando publiques cambios para avisar a los usuarios de la nueva versión. */
-const VERSION='sl-v48';
+const VERSION='sl-v49';
 const SHELL=[
   './',
   './index.html',
